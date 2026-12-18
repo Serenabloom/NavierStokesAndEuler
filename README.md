@@ -64,3 +64,9 @@ X-RateLimit-Reset: 1705000000
 ```
 
 HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
+
+
+## 📌 使用说明
+本仓库资源仅供学习参考，请合理合规使用。
+使用中有疑问，可在 Issue 留言交流。
+感谢支持，欢迎 Star ⭐
