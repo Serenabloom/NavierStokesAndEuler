@@ -70,3 +70,12 @@ HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
 本仓库资源仅供学习参考，请合理合规使用。
 使用中有疑问，可在 Issue 留言交流。
 感谢支持，欢迎 Star ⭐
+
+
+## Stability Guarantees
+- `main`: active development, breaking changes can occur
+- Semver tagged releases: intended for production
+## Contributing
+New features must include tests and documentation.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
